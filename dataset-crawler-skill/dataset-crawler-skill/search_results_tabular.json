@@ -1,0 +1,37 @@
+[
+  {
+    "title": "tablib",
+    "url": "https://github.com/jazzband/tablib",
+    "description": "Python Module for Tabular Datasets in XLS, CSV, JSON, YAML, &c.",
+    "stars": 4754,
+    "source": "github"
+  },
+  {
+    "title": "NVTabular",
+    "url": "https://github.com/NVIDIA-Merlin/NVTabular",
+    "description": "NVTabular is a feature engineering and preprocessing library for tabular data designed to quickly and easily manipulate terabyte scale datasets used to train deep learning based recommender systems.",
+    "stars": 1140,
+    "source": "github"
+  },
+  {
+    "title": "TALENT",
+    "url": "https://github.com/LAMDA-Tabular/TALENT",
+    "description": "A comprehensive toolkit and benchmark for tabular data learning, featuring 35+ deep methods, more than 10 classical methods, and 300 diverse tabular datasets.",
+    "stars": 821,
+    "source": "github"
+  },
+  {
+    "title": "viz-gpt",
+    "url": "https://github.com/ObservedObserver/viz-gpt",
+    "description": "Make contextual data visualization with Chat Interface from tabular datasets. AI data visualization.",
+    "stars": 626,
+    "source": "github"
+  },
+  {
+    "title": "datapackage",
+    "url": "https://github.com/frictionlessdata/datapackage",
+    "description": "Data Package is a standard consisting of a set of simple yet extensible specifications to describe datasets, data files and tabular data. It is a data definition language (DDL) and data API that facilitates findability, accessibility, interoperability, and reusability (FAIR) of data.",
+    "stars": 563,
+    "source": "github"
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "name": "dataset-crawler",
+  "description": "爬取多个公开数据集网站的工具，支持 Kaggle、UCI ML Repository、GitHub 搜索，以及下载与 JSON 导出。",
+  "version": "1.1.0",
+  "author": "Claude + Codex",
+  "entrypoint": "main.py",
+  "commands": {
+    "search": {
+      "description": "搜索公开数据集",
+      "usage": "search <关键词> [--limit 10] [--output 结果文件.json]",
+      "examples": [
+        "search machine learning",
+        "search covid-19 --limit 20",
+        "search iris --output ./results/iris.json"
+      ]
+    },
+    "download": {
+      "description": "下载数据集文件",
+      "usage": "download <URL> [--path ./downloads]",
+      "examples": [
+        "download https://example.com/dataset.csv",
+        "download https://raw.githubusercontent.com/uiuc-cse/data-fa14/gh-pages/data/iris.csv --path ./data"
+      ]
+    },
+    "list": {
+      "description": "列出支持的数据源",
+      "usage": "list"
+    },
+    "test": {
+      "description": "执行 smoke test",
+      "usage": "python test.py"
+    }
+  },
+  "dependencies": [
+    "requests>=2.28.0",
+    "beautifulsoup4>=4.11.0",
+    "lxml>=4.9.0"
+  ]
+}
